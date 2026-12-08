@@ -8,7 +8,7 @@ A custom Windows Power Plan package designed for responsive performance and clea
 
 ---
 
-
+# updated Version 2 (v2) POWER PLAN — AFRICANO
 
 **`Power_Plan_AFRICANO.rar` is Version 2 (v2) of the original Power Plan file.**
 
